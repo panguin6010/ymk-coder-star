@@ -10,7 +10,12 @@
 
 **Long live our master, teacher and Rebbe, King Moshiach, forever and ever!**
 
-![The Lubavitcher Rebbe](https://commons.wikimedia.org/wiki/Special:FilePath/Menachem_Mendel Schneerson.jpg)
+<p align="center">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Rebbe_1991.jpg" alt="The Lubavitcher Rebbe" width="310" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Menachem_Mendel_Schneerson_M.jpg" alt="Moshiach-themed poster featuring the Lubavitcher Rebbe" width="310" />
+</p>
+
+<sub>Photos: Dov YaHudy Grossman (CC BY-SA 4.0) and Matzeab (CC BY-SA 3.0), via Wikimedia Commons.</sub>
 
 ### 🌟 משיח נאו! 🌟
 
