@@ -4,46 +4,60 @@
 
 # 👑 יחי אדוננו מורנו ורבינו מלך המשיח לעולם ועד! 👑
 
-## ✨ WE WANT MOSHIACH NOW! ✨
+## 🔥 הרבי מליובאוויטש מלך המשיח 🔥
 
-### הרבי מליובאוויטש — מלך המשיח
+### THE REBBE IS MELECH HAMOSHIACH!
 
-**Long live our master, teacher and Rebbe, King Moshiach, forever and ever!**
+**WE WANT MOSHIACH NOW! • משיח נאו!**
 
-<p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Rebbe_1991.jpg" alt="The Lubavitcher Rebbe" width="310" />
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Menachem_Mendel_Schneerson_M.jpg" alt="Moshiach-themed poster featuring the Lubavitcher Rebbe" width="310" />
-</p>
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Rebbe_1991.jpg" alt="The Lubavitcher Rebbe" width="340">
 
-<sub>Photos: Dov YaHudy Grossman (CC BY-SA 4.0) and Matzeab (CC BY-SA 3.0), via Wikimedia Commons.</sub>
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Menachem%20Mendel%20Schneerson%20M.jpg" alt="The Rebbe on a Moshiach poster in Tzfat" width="260">
 
-### 🌟 משיח נאו! 🌟
+<sub>Images via Wikimedia Commons: Dov YaHudy Grossman (CC BY-SA 4.0) and Matzeab (CC BY-SA 3.0).</sub>
 
-**תורה • מצוות • גאולה**
+# ✨ יחי המלך המשיח! ✨
+
+### לאלתר לגאולה • משיח עכשיו
+
+**Yechi Adoneinu Moreinu V'Rabbeinu Melech HaMoshiach L'olam Va'ed!**
 
 </div>
 
 ---
 
-## 🌍 Preparing the world for Geulah
+## 🌍 Living with Moshiach
 
-Inspired by the teachings of the Lubavitcher Rebbe, Rabbi Menachem Mendel Schneerson, and the conviction that every mitzvah brings the world closer to the Geulah.
+The central message of this profile is my belief that **the Lubavitcher Rebbe, Rabbi Menachem Mendel Schneerson, is Melech HaMoshiach**.
 
-> **אנו רוצים משיח עכשיו!**  
-> We want Moshiach now!
+**The Geulah is not just a distant idea. We want Moshiach now!**
 
-## 👨‍💻 About me
+### 🕯️ תורה • מצוות • גאולה
 
-I'm a software developer working with **React, TypeScript, JavaScript, Node.js and Next.js**.
-
-I enjoy building useful applications, learning new technologies and combining creativity with purpose.
+Every mitzvah, every act of goodness and kindness, and every moment of Torah learning brings more light into the world.
 
 <div align="center">
 
+## 👑 קבלת פני משיח צדקנו 👑
+
+### יחי אדוננו מורנו ורבינו מלך המשיח לעולם ועד!
+
+</div>
+
 ---
 
-### 🕯️ להוסיף באור ובטוב — Add light and goodness
+## 👨‍💻 A little about me
 
-# יחי המלך המשיח!
+I'm a software developer working with **React • TypeScript • JavaScript • Node.js • Next.js**.
+
+I enjoy building useful applications and combining technology, creativity and purpose.
+
+---
+
+<div align="center">
+
+# 🔥 WE WANT MOSHIACH NOW! 🔥
+
+### יחי המלך!
 
 </div>
