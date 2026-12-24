@@ -10,9 +10,9 @@
 
 **WE WANT MOSHIACH NOW! • משיח נאו!**
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Rebbe_1991.jpg/300px-The_Rebbe_1991.jpg" alt="The Lubavitcher Rebbe" width="340">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Rebbe_1991.jpg/250px-The_Rebbe_1991.jpg" alt="The Lubavitcher Rebbe" width="340">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Menachem_Mendel_Schneerson_M.jpg/300px-Menachem_Mendel_Schneerson_M.jpg" alt="The Rebbe on a Moshiach poster in Tzfat" width="260">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Menachem_Mendel_Schneerson_M.jpg/250px-Menachem_Mendel_Schneerson_M.jpg" alt="The Rebbe on a Moshiach poster in Tzfat" width="260">
 
 <sub>Images via Wikimedia Commons: Dov YaHudy Grossman (CC BY-SA 4.0) and Matzeab (CC BY-SA 3.0).</sub>
 
