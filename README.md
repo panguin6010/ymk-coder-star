@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ymk-coder-star/ymk-coder-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# בס״ד
 
-Here are some ideas to get you started:
+# 👑 יחי אדוננו מורנו ורבינו מלך המשיח לעולם ועד! 👑
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ WE WANT MOSHIACH NOW! ✨
+
+### הרבי מליובאוויטש — מלך המשיח
+
+**Long live our master, teacher and Rebbe, King Moshiach, forever and ever!**
+
+![The Lubavitcher Rebbe](https://commons.wikimedia.org/wiki/Special:FilePath/Menachem_Mendel Schneerson.jpg)
+
+### 🌟 משיח נאו! 🌟
+
+**תורה • מצוות • גאולה**
+
+</div>
+
+---
+
+## 🌍 Preparing the world for Geulah
+
+Inspired by the teachings of the Lubavitcher Rebbe, Rabbi Menachem Mendel Schneerson, and the conviction that every mitzvah brings the world closer to the Geulah.
+
+> **אנו רוצים משיח עכשיו!**  
+> We want Moshiach now!
+
+## 👨‍💻 About me
+
+I'm a software developer working with **React, TypeScript, JavaScript, Node.js and Next.js**.
+
+I enjoy building useful applications, learning new technologies and combining creativity with purpose.
+
+<div align="center">
+
+---
+
+### 🕯️ להוסיף באור ובטוב — Add light and goodness
+
+# יחי המלך המשיח!
+
+</div>
